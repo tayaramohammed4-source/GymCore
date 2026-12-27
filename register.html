@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GymCore | التسجيل</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <a href="index.html" class="logo">GYM<span>CORE</span></a>
+
+        <nav>
+            <a href="index.html">الرئيسية</a>
+            <a href="plans.html">الاشتراكات</a>
+            <a href="trainers.html">المدربون</a>
+            <a href="contact.html">تواصل معنا</a>
+            <a href="login.html" class="btn">تسجيل الدخول</a>
+        </nav>
+    </header>
+
+    <section class="form-box">
+
+        <h2>تسجيل عضو جديد</h2>
+
+        <form onsubmit="registerMember(event)">
+
+            <label for="name">الاسم الكامل</label>
+            <input type="text" id="name" required>
+
+            <label for="phone">رقم الهاتف</label>
+            <input type="tel" id="phone" pattern="[0-9]{7,15}" required>
+
+            <label for="memberPlan">الباقة</label>
+
+            <select id="memberPlan">
+                <option value="0">الأساسية</option>
+                <option value="1">المتقدمة</option>
+                <option value="2">المميزة VIP</option>
+            </select>
+
+            <label for="memberDuration">مدة الاشتراك</label>
+
+            <select id="memberDuration">
+                <option value="30">30 يومًا</option>
+                <option value="90">90 يومًا</option>
+            </select>
+
+            <label for="memberStart">تاريخ البداية</label>
+            <input type="date" id="memberStart" required>
+
+            <button type="submit" class="btn">إتمام التسجيل</button>
+
+        </form>
+
+        <p id="registerResult"></p>
+
+        <a href="login.html" class="btn-outline">تسجيل الدخول</a>
+
+    </section>
+
+    <footer>
+        <p>جميع الحقوق محفوظة © GymCore 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

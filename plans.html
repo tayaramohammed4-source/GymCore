@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GymCore | الاشتراكات</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <a href="index.html" class="logo">GYM<span>CORE</span></a>
+
+        <nav>
+            <a href="index.html">الرئيسية</a>
+            <a href="plans.html">الاشتراكات</a>
+            <a href="trainers.html">المدربون</a>
+            <a href="contact.html">تواصل معنا</a>
+            <a href="login.html" class="btn">تسجيل الدخول</a>
+        </nav>
+    </header>
+
+    <section class="features">
+
+        <h2>باقات الاشتراك</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>الباقة الأساسية</h3>
+                <h2>100 <span>د.ل</span></h2>
+                <p>اشتراك لمدة 30 يومًا</p>
+                <p>270 د.ل لمدة 90 يومًا</p>
+                <p>استخدام الأجهزة الرياضية</p>
+                <a href="register.html" class="btn">اشترك الآن</a>
+            </div>
+
+            <div class="card">
+                <h3>الباقة المتقدمة</h3>
+                <h2>140 <span>د.ل</span></h2>
+                <p>اشتراك لمدة 30 يومًا</p>
+                <p>390 د.ل لمدة 90 يومًا</p>
+                <p>الأجهزة والبرامج التدريبية الجماعية</p>
+                <a href="register.html" class="btn">اشترك الآن</a>
+            </div>
+
+            <div class="card">
+                <h3>الباقة المميزة VIP</h3>
+                <h2>200 <span>د.ل</span></h2>
+                <p>اشتراك لمدة 30 يومًا</p>
+                <p>540 د.ل لمدة 90 يومًا</p>
+                <p>جميع خدمات الصالة ومتابعة المدربين</p>
+                <a href="register.html" class="btn">اشترك الآن</a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="form-box">
+
+        <h2>حاسبة الاشتراك</h2>
+
+        <label for="planType">نوع الباقة</label>
+
+        <select id="planType">
+            <option value="0">الأساسية</option>
+            <option value="1">المتقدمة</option>
+            <option value="2">المميزة VIP</option>
+        </select>
+
+        <label for="planDuration">مدة الاشتراك</label>
+
+        <select id="planDuration">
+            <option value="30">30 يومًا</option>
+            <option value="90">90 يومًا</option>
+        </select>
+
+        <label for="startDate">تاريخ بداية الاشتراك</label>
+
+        <input type="date" id="startDate">
+
+        <button class="btn" onclick="calculatePlan()">
+            حساب التكلفة
+        </button>
+
+        <p id="planResult"></p>
+
+    </section>
+
+    <footer>
+        <p>جميع الحقوق محفوظة © GymCore 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

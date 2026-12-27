@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GymCore | لوحة الإدارة</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body onload="showEmployees()">
+
+    <header>
+        <a href="index.html" class="logo">GYM<span>CORE</span></a>
+
+        <nav>
+            <a href="index.html">الرئيسية</a>
+            <button class="btn" onclick="logout()">تسجيل الخروج</button>
+        </nav>
+    </header>
+
+    <section class="dashboard">
+
+        <h1>لوحة تحكم العامل</h1>
+
+        <div class="cards statistics">
+
+            <div class="card">
+                <h3>إجمالي الأعضاء</h3>
+                <h1 id="totalMembers">0</h1>
+            </div>
+
+            <div class="card">
+                <h3>الاشتراكات النشطة</h3>
+                <h1 id="activeMembers">0</h1>
+            </div>
+
+            <div class="card">
+                <h3>الاشتراكات المنتهية</h3>
+                <h1 id="expiredMembers">0</h1>
+            </div>
+
+            <div class="card">
+                <h3>قيمة الاشتراكات المسجلة</h3>
+                <h1 id="totalPrice">0</h1>
+            </div>
+
+        </div>
+
+        <h2>إدارة الأعضاء</h2>
+
+        <div class="filters">
+
+            <input type="text" id="searchMember"
+                   placeholder="البحث بالاسم أو الهاتف أو الرمز"
+                   oninput="showEmployees()">
+
+            <select id="statusFilter" onchange="showEmployees()">
+                <option value="all">جميع الاشتراكات</option>
+                <option value="نشط">نشط</option>
+                <option value="منتهي">منتهي</option>
+                <option value="قريب من الانتهاء">قريب من الانتهاء</option>
+                <option value="لم يبدأ">لم يبدأ</option>
+            </select>
+
+            <a href="#formTitle" class="btn" onclick="clearEmployeeForm()">
+                إضافة عضو
+            </a>
+
+        </div>
+
+        <div class="table-wrapper">
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>الرقم</th>
+                        <th>الاسم</th>
+                        <th>الهاتف</th>
+                        <th>رمز الدخول</th>
+                        <th>الباقة</th>
+                        <th>تاريخ الانتهاء</th>
+                        <th>الحالة</th>
+                        <th>الإجراءات</th>
+                    </tr>
+                </thead>
+
+                <tbody id="membersTable"></tbody>
+
+            </table>
+
+        </div>
+
+    </section>
+
+    <section class="form-box">
+
+        <h2 id="formTitle">إضافة عضو جديد</h2>
+
+        <form id="employeeForm" onsubmit="saveEmployeeMember(event)">
+
+            <input type="hidden" id="editId">
+
+            <label for="name">الاسم الكامل</label>
+            <input type="text" id="name" required>
+
+            <label for="phone">رقم الهاتف</label>
+            <input type="tel" id="phone" pattern="[0-9]{7,15}" required>
+
+            <label for="memberPlan">الباقة</label>
+
+            <select id="memberPlan">
+                <option value="0">الأساسية</option>
+                <option value="1">المتقدمة</option>
+                <option value="2">المميزة VIP</option>
+            </select>
+
+            <label for="memberDuration">المدة</label>
+
+            <select id="memberDuration">
+                <option value="30">30 يومًا</option>
+                <option value="90">90 يومًا</option>
+            </select>
+
+            <label for="memberStart">تاريخ البداية</label>
+            <input type="date" id="memberStart" required>
+
+            <button type="submit" class="btn">حفظ البيانات</button>
+
+        </form>
+
+        <p id="registerResult"></p>
+
+        <button class="btn-outline" onclick="clearEmployeeForm()">
+            تفريغ النموذج
+        </button>
+
+    </section>
+
+    <footer>
+        <p>جميع الحقوق محفوظة © GymCore 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,471 @@
+/* التنسيق العام */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #101010;
+    color: white;
+}
+
+/* الشريط العلوي */
+
+header {
+    background-color: #161616;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+/* شعار الموقع */
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+    direction: ltr;
+}
+
+span {
+    color: #c6ff00;
+}
+
+/* قائمة التنقل */
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #c6ff00;
+}
+
+/* الأزرار الرئيسية */
+
+.btn {
+    display: inline-block;
+    background-color: #c6ff00;
+    color: black;
+    padding: 14px 25px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+nav .btn {
+    color: black;
+}
+
+.btn:hover {
+    background-color: #a8d900;
+    color: black;
+}
+
+/* الأزرار ذات الإطار */
+
+.btn-outline {
+    display: inline-block;
+    border: 2px solid #c6ff00;
+    color: #c6ff00;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.btn-outline:hover {
+    background-color: #c6ff00;
+    color: black;
+}
+
+/* الواجهة الرئيسية */
+
+.hero {
+    min-height: 650px;
+    background-color: #171717;
+
+    background-image: linear-gradient(
+        270deg, #000000d9, #00000033
+    ), url("images/gym.png");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+    padding: 60px 8%;
+}
+
+.hero h1 {
+    font-size: 65px;
+    margin: 0;
+}
+
+.hero p {
+    color: #cccccc;
+    font-size: 20px;
+    max-width: 500px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+/* قسم الخدمات */
+
+.features {
+    padding: 60px 5%;
+    text-align: center;
+}
+
+.features h2 {
+    font-size: 35px;
+}
+
+/* حاوية البطاقات */
+
+.cards {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+}
+
+/* تنسيق كل بطاقة */
+
+.card {
+    background-color: #1c1c1c;
+    border: 1px solid #333333;
+    border-radius: 10px;
+    padding: 30px;
+    flex: 1;
+    text-align: right;
+}
+
+.card:hover {
+    border-color: #c6ff00;
+}
+
+.card p {
+    color: #bbbbbb;
+    line-height: 1.6;
+}
+
+.card a {
+    text-decoration: none;
+    color: #c6ff00;
+}
+
+/* أسفل الصفحة */
+
+footer {
+    background-color: #080808;
+    text-align: center;
+    color: #aaaaaa;
+    padding: 25px;
+}
+
+/* التنسيق الخاص بالهواتف */
+
+@media (max-width: 768px) {
+
+    header {
+        justify-content: center;
+        gap: 20px;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        min-height: 500px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .cards {
+        flex-direction: column;
+    }
+}
+/* تنسيق النماذج */
+
+.form-box {
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #1c1c1c;
+    border: 1px solid #333333;
+    border-radius: 10px;
+}
+
+.form-box h2 {
+    text-align: center;
+    color: #c6ff00;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    background-color: #272727;
+    color: white;
+    border: 1px solid #444444;
+    border-radius: 5px;
+    font-family: inherit;
+}
+
+button {
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 16px;
+}
+
+.form-box .btn {
+    width: 100%;
+}
+
+#planResult {
+    color: #c6ff00;
+    line-height: 2;
+}
+
+.card .btn {
+    color: black;
+}
+/* لوحة تحكم العميل */
+
+.dashboard {
+    max-width: 1200px;
+    margin: auto;
+    padding: 40px 5%;
+}
+
+.dashboard h1 {
+    font-size: 32px;
+}
+
+.progress-card {
+    margin-top: 25px;
+    text-align: center;
+}
+
+#remainingDays {
+    font-size: 50px;
+    color: #c6ff00;
+}
+
+progress {
+    width: 100%;
+    height: 25px;
+    accent-color: #c6ff00;
+}
+
+.status-active {
+    color: #4caf50;
+}
+
+.status-warning {
+    color: orange;
+}
+
+.status-expired {
+    color: #ff5252;
+}
+
+.status-pending {
+    color: #cccccc;
+}
+/* إحصائيات لوحة العامل */
+
+.statistics {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.statistics .card {
+    text-align: center;
+}
+
+.statistics h1 {
+    color: #c6ff00;
+}
+
+/* البحث والتصفية */
+
+.filters {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.filters input, .filters select {
+    margin: 0;
+    flex: 1;
+    min-width: 0;
+}
+
+/* جدول الأعضاء */
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #1c1c1c;
+}
+
+th, td {
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid #333333;
+}
+
+th {
+    background-color: #c6ff00;
+    color: black;
+}
+
+tr:hover {
+    background-color: #292929;
+}
+
+.edit-btn, .delete-btn, .renew-btn {
+    padding: 8px 12px;
+    border-radius: 5px;
+    margin: 3px;
+    color: white;
+}
+
+.edit-btn {
+    background-color: #1976d2;
+}
+
+.delete-btn {
+    background-color: #c62828;
+}
+
+.renew-btn {
+    background-color: #388e3c;
+}
+
+/* دعم الهواتف */
+
+@media (max-width: 768px) {
+
+    .filters {
+        flex-direction: column;
+    }
+
+    table {
+        min-width: 850px;
+    }
+
+    .form-box {
+        margin: 20px 15px;
+    }
+}
+/* صفحة المدربين */
+
+.trainers-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.trainer-card {
+    padding: 30px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.trainer-card:hover {
+    transform: translateY(-5px);
+    border-color: #c6ff00;
+}
+
+.trainer-card h2 {
+    color: white;
+}
+
+.trainer-card hr {
+    border: 0;
+    border-top: 1px solid #444;
+    margin: 25px 0;
+}
+
+.trainer-card p {
+    color: #bbb;
+}
+
+/* تحسين الأزرار الثانوية */
+
+button.btn-outline {
+    background-color: transparent;
+}
+
+/* الشاشات المتوسطة */
+
+@media (max-width: 900px) {
+
+    .trainers-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+/* شاشات الهواتف */
+
+@media (max-width: 600px) {
+
+    .trainers-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+/* صفحة التواصل */
+
+textarea {
+    resize: vertical;
+}
+
+#contactResult {
+    color: #c6ff00;
+    text-align: center;
+    margin-top: 20px;
+}
+.demo-info {
+    margin-top: 25px;
+    padding: 15px;
+    background-color: #262626;
+    border-right: 3px solid #c6ff00;
+    border-radius: 5px;
+}
+
+.demo-info strong,
+.demo-info a {
+    color: #c6ff00;
+}

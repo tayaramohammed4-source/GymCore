@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GymCore | تسجيل الدخول</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <a href="index.html" class="logo">GYM<span>CORE</span></a>
+
+        <nav>
+            <a href="index.html">الرئيسية</a>
+            <a href="plans.html">الاشتراكات</a>
+            <a href="trainers.html">المدربون</a>
+            <a href="contact.html">تواصل معنا</a>
+        </nav>
+    </header>
+
+    <section class="form-box">
+
+        <h2>تسجيل الدخول</h2>
+
+        <label for="role">نوع المستخدم</label>
+
+        <select id="role">
+            <option value="member">عميل</option>
+            <option value="employee">عامل</option>
+        </select>
+
+        <label for="loginCode">رمز الدخول</label>
+
+        <input type="password" id="loginCode"
+               placeholder="أدخل رمز الدخول">
+
+        <button class="btn" onclick="login()">
+            دخول
+        </button>
+
+        <p id="loginResult"></p>
+
+        <p>ليس لديك حساب؟</p>
+
+        <a href="register.html" class="btn-outline">
+            تسجيل عضو جديد
+        </a>
+<div class="demo-info">
+
+    <h3>تجربة النظام</h3>
+
+    <p>رمز دخول العامل: <strong>E0001</strong></p>
+
+    <p>لتجربة حساب العضو، سجل عضواً جديداً واحصل على رمز الدخول.</p>
+
+    <a href="register.html">تسجيل عضو جديد</a>
+
+</div>
+    </section>
+
+    <footer>
+        <p>جميع الحقوق محفوظة © GymCore 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

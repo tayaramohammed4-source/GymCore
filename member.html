@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GymCore | حساب العضوية</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body onload="showMember()">
+
+    <header>
+        <a href="index.html" class="logo">GYM<span>CORE</span></a>
+
+        <nav>
+            <a href="index.html">الرئيسية</a>
+            <a href="trainers.html">المدربون</a>
+            <button class="btn" onclick="logout()">تسجيل الخروج</button>
+        </nav>
+    </header>
+
+    <section class="dashboard">
+
+        <h1>مرحبًا، <span id="memberName"></span></h1>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <h2>بيانات العضوية</h2>
+
+                <p>رقم العضوية: <strong id="memberNumber"></strong></p>
+
+                <p>رقم الهاتف: <strong id="memberPhone"></strong></p>
+
+                <p>رمز الدخول: <strong id="memberCode"></strong></p>
+
+            </div>
+
+            <div class="card">
+
+                <h2>الاشتراك الحالي</h2>
+
+                <p>نوع الباقة: <strong id="currentPlan"></strong></p>
+
+                <p>قيمة الاشتراك: <strong id="currentPrice"></strong></p>
+
+                <p>تاريخ البداية: <strong id="currentStart"></strong></p>
+
+                <p>تاريخ الانتهاء: <strong id="currentEnd"></strong></p>
+
+                <p>الحالة: <strong id="memberStatus"></strong></p>
+
+            </div>
+
+        </div>
+
+        <div class="card progress-card">
+
+            <h2>الأيام المتبقية</h2>
+
+            <h1 id="remainingDays"></h1>
+
+            <progress id="membershipProgress" value="0" max="100"></progress>
+
+            <p>المدة المستهلكة من الاشتراك</p>
+
+        </div>
+
+    </section>
+
+    <footer>
+        <p>جميع الحقوق محفوظة © GymCore 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
